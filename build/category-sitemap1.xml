@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/sitemaps_xsl.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>/actualites/</loc>
+</url>
+<url>
+<loc>/documents/</loc>
+</url>
+<url>
+<loc>/english/</loc>
+</url>
+<url>
+<loc>/lds/</loc>
+</url>
+<url>
+<loc>/nouvelles/</loc>
+</url>
+<url>
+<loc>/poesie/</loc>
+</url>
+<url>
+<loc>/poireau_universe/</loc>
+</url>
+<url>
+<loc>/syntheses/</loc>
+</url>
+<url>
+<loc>/theatre/</loc>
+</url></urlset>

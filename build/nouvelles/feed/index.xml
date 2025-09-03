@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Nouvelles &#8211; BeSeven</title>
+	<atom:link href="/nouvelles/feed/" rel="self" type="application/rss+xml" />
+	<link>/</link>
+	<description>Ambition, Connaissance et Excellence</description>
+	<lastBuildDate>Sat, 23 Mar 2019 23:03:46 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>OUI – Robert Schreiner</title>
+		<link>/oui/</link>
+		
+		<dc:creator><![CDATA[Robert Schreiner]]></dc:creator>
+		<pubDate>Sat, 19 Jan 2019 20:12:00 +0000</pubDate>
+				<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=1905</guid>
+
+					<description><![CDATA[Télécharger la nouvelle au format PDF Nuit noire. Neige blanche. Eaux sombres. Écume glacée. Hier, les flonflons et les pétarades de la fête polluaient la quiétude du village. Ce soir, il ne reste qu’un éclairage blafard voilé par le brouillard. Il suffit de monter sur le parapet, de faire un pas et l’absurde comédie trouvera [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Eux – Lucas Federlen</title>
+		<link>/eux/</link>
+		
+		<dc:creator><![CDATA[Lucas Federlen]]></dc:creator>
+		<pubDate>Tue, 18 Sep 2018 08:09:18 +0000</pubDate>
+				<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=1843</guid>
+
+					<description><![CDATA[Télécharger la nouvelle au format PDF Le monde dans lequel je vis n’est plus ce à quoi il aurait dû ressembler. Il n’existe rien de plus rageant que le souvenir révolu de ma jeunesse. Le souvenir d’un passé heureux, gâché. Gâché par des hommes, hommes qui avaient déjà tout. Tout sauf la première place, le [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Lettre à Toi – Robert Schreiner</title>
+		<link>/lettre-a-toi/</link>
+		
+		<dc:creator><![CDATA[Robert Schreiner]]></dc:creator>
+		<pubDate>Wed, 26 Jul 2017 18:08:00 +0000</pubDate>
+				<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=1892</guid>
+
+					<description><![CDATA[Télécharger la nouvelle au format PDF Bonjour ! Tu as probablement oublié, mais il y a peu de temps, tu m’as demandé de t’écrire et c’est avec grand plaisir que je m’empresse de répondre à ton attente. Qui suis-je ? Pour le moment, permets-moi de me définir de façon simple et sommaire : Je suis [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Elle (partie 2) – Lucas Federlen</title>
+		<link>/elle-2/</link>
+		
+		<dc:creator><![CDATA[Lucas Federlen]]></dc:creator>
+		<pubDate>Wed, 25 Jan 2017 20:43:41 +0000</pubDate>
+				<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=936</guid>
+
+					<description><![CDATA[Télécharger la nouvelle au format PDF Lien vers la partie 1 Je me souviens d’une vie, j’aimerais la dissocier de moi, ne pas y avoir été ni l’avoir fait. Lorsque je me suis réveillée dans cette maison de banlieue, je sentais une colère en moi, pénétrante et enfouie. Je me souviens avoir été saisi en [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Elle (partie 1) – Lucas Federlen</title>
+		<link>/elle-1/</link>
+		
+		<dc:creator><![CDATA[Lucas Federlen]]></dc:creator>
+		<pubDate>Fri, 20 Jan 2017 20:49:32 +0000</pubDate>
+				<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=912</guid>
+
+					<description><![CDATA[Télécharger la nouvelle au format PDF Au cours d’une vie, il m’est donné de voir et d’étudier, d’observer et d’apprendre. Souvent, je me mets à faire comme mes modèles, vivre à leur manière, m’habituer à leurs coutumes et m’y plaire jusqu’à me confondre à eux. Il m’est même arrivé d’oublier qui je suis et mourir [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Le sage d&#8217;Okinawa – Adrien Moyaux</title>
+		<link>/sage-okinawa/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Tue, 03 Jan 2017 13:51:14 +0000</pubDate>
+				<category><![CDATA[Livre de Savoir]]></category>
+		<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=923</guid>
+
+					<description><![CDATA[Un sage, qui avait connu moultes aventures durant sa longue existence, décida de se rendre en ville pour changer d’air. Après avoir marché toute la journée, il arriva à une auberge sur la route. Se désaltérant après cette longue marche, il entendit un homme clamer qu’il était supérieur aux paysans. Il se targuait avoir lu [&#8230;]]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

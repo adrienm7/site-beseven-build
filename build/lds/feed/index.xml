@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Livre de Savoir &#8211; BeSeven</title>
+	<atom:link href="/lds/feed/" rel="self" type="application/rss+xml" />
+	<link>/</link>
+	<description>Ambition, Connaissance et Excellence</description>
+	<lastBuildDate>Sun, 22 Oct 2017 11:13:02 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>Bande-annonce du Livre de Savoir</title>
+		<link>/bande-annonce-livre-de-savoir/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Sun, 29 Apr 2018 12:57:19 +0000</pubDate>
+				<category><![CDATA[Documents]]></category>
+		<category><![CDATA[Livre de Savoir]]></category>
+		<guid isPermaLink="false">/?p=1037</guid>
+
+					<description><![CDATA[Cette vidéo n&#8217;a pas valeur de bande-annonce « officielle » du Livre de Savoir, c&#8217;est pour cela qu&#8217;elle n&#8217;est pas présente sur sa page de présentation. Trailer du Livre de Savoir (version 1) Votre navigateur ne permet pas de lire les vidéos. Mais vous pouvez toujours la télécharger ! Trailer du Livre de Savoir (version 2) Votre [&#8230;]]]></description>
+		
+		
+		<enclosure url="/documents/videos/livre_de_savoir_1.mp4" length="0" type="video/mp4" />
+<enclosure url="/documents/videos/livre_de_savoir_2.mp4" length="0" type="video/mp4" />
+
+			</item>
+		<item>
+		<title>Articles sur le Livre de Savoir dans la presse</title>
+		<link>/livre-de-savoir-presse/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Thu, 20 Apr 2017 08:52:59 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Documents]]></category>
+		<category><![CDATA[Livre de Savoir]]></category>
+		<guid isPermaLink="false">/?p=177</guid>
+
+					<description><![CDATA[]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Dédicaces du Livre de Savoir par Adrien Moyaux</title>
+		<link>/dedicaces-livre-de-savoir/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Tue, 04 Apr 2017 16:52:05 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Livre de Savoir]]></category>
+		<guid isPermaLink="false">/?p=171</guid>
+
+					<description><![CDATA[Samedi 22/10/16 à la librairie Mille Feuilles (au centre-ville d&#8217;Altkirch) de 9h30 à 12h. Grand succès qui aura notamment placé le Livre de Savoir 15ème des meilleures ventes des librairies d&#8217;Alsace, sachant qu&#8217;il n&#8217;était présent que dans une seule librairie sur 14 (Plus d&#8217;informations ici). Samedi 29/10/16 à l&#8217;espace culturel du Leclerc d&#8217;Altkirch de 10h [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Le sage d&#8217;Okinawa – Adrien Moyaux</title>
+		<link>/sage-okinawa/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Tue, 03 Jan 2017 13:51:14 +0000</pubDate>
+				<category><![CDATA[Livre de Savoir]]></category>
+		<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=923</guid>
+
+					<description><![CDATA[Un sage, qui avait connu moultes aventures durant sa longue existence, décida de se rendre en ville pour changer d’air. Après avoir marché toute la journée, il arriva à une auberge sur la route. Se désaltérant après cette longue marche, il entendit un homme clamer qu’il était supérieur aux paysans. Il se targuait avoir lu [&#8230;]]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

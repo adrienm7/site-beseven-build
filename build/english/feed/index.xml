@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>English &#8211; BeSeven</title>
+	<atom:link href="/english/feed/" rel="self" type="application/rss+xml" />
+	<link>/</link>
+	<description>Ambition, Connaissance et Excellence</description>
+	<lastBuildDate>Sun, 22 Oct 2017 11:15:26 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>Publication of the book Philippe Zeidler and the School of Leeks</title>
+		<link>/publication-philippe-zeidler/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Sun, 22 Jan 2017 00:09:57 +0000</pubDate>
+				<category><![CDATA[English]]></category>
+		<category><![CDATA[Poireau Universe]]></category>
+		<guid isPermaLink="false">/?p=861</guid>
+
+					<description><![CDATA[Philippe, a 16-year-old student, moved to Bartenheim, a little town in Alsace. He will discover the famous School of Leeks and understand that his expected quiet school year is not going to happen&#8230; Placed by error in Abibac, he won&#8217;t be able to escape his new class. He will have to face its principal professor [&#8230;]]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

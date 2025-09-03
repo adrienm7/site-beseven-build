@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Robert Schreiner &#8211; BeSeven</title>
+	<atom:link href="/auteur/robert/feed/" rel="self" type="application/rss+xml" />
+	<link>/</link>
+	<description>Ambition, Connaissance et Excellence</description>
+	<lastBuildDate>Sat, 23 Mar 2019 23:03:46 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>OUI – Robert Schreiner</title>
+		<link>/oui/</link>
+		
+		<dc:creator><![CDATA[Robert Schreiner]]></dc:creator>
+		<pubDate>Sat, 19 Jan 2019 20:12:00 +0000</pubDate>
+				<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=1905</guid>
+
+					<description><![CDATA[Télécharger la nouvelle au format PDF Nuit noire. Neige blanche. Eaux sombres. Écume glacée. Hier, les flonflons et les pétarades de la fête polluaient la quiétude du village. Ce soir, il ne reste qu’un éclairage blafard voilé par le brouillard. Il suffit de monter sur le parapet, de faire un pas et l’absurde comédie trouvera [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Lettre à Toi – Robert Schreiner</title>
+		<link>/lettre-a-toi/</link>
+		
+		<dc:creator><![CDATA[Robert Schreiner]]></dc:creator>
+		<pubDate>Wed, 26 Jul 2017 18:08:00 +0000</pubDate>
+				<category><![CDATA[Nouvelles]]></category>
+		<guid isPermaLink="false">/?p=1892</guid>
+
+					<description><![CDATA[Télécharger la nouvelle au format PDF Bonjour ! Tu as probablement oublié, mais il y a peu de temps, tu m’as demandé de t’écrire et c’est avec grand plaisir que je m’empresse de répondre à ton attente. Qui suis-je ? Pour le moment, permets-moi de me définir de façon simple et sommaire : Je suis [&#8230;]]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

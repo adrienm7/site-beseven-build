@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Poireau Universe &#8211; BeSeven</title>
+	<atom:link href="/poireau_universe/feed/" rel="self" type="application/rss+xml" />
+	<link>/</link>
+	<description>Ambition, Connaissance et Excellence</description>
+	<lastBuildDate>Sun, 22 Oct 2017 11:15:26 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>Publication of the book Philippe Zeidler and the School of Leeks</title>
+		<link>/publication-philippe-zeidler/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Sun, 22 Jan 2017 00:09:57 +0000</pubDate>
+				<category><![CDATA[English]]></category>
+		<category><![CDATA[Poireau Universe]]></category>
+		<guid isPermaLink="false">/?p=861</guid>
+
+					<description><![CDATA[Philippe, a 16-year-old student, moved to Bartenheim, a little town in Alsace. He will discover the famous School of Leeks and understand that his expected quiet school year is not going to happen&#8230; Placed by error in Abibac, he won&#8217;t be able to escape his new class. He will have to face its principal professor [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Sortie du livre Philippe Zeidler et l&#8217;École des Poireaux</title>
+		<link>/sortie-philippe-zeidler/</link>
+		
+		<dc:creator><![CDATA[Lucas Federlen]]></dc:creator>
+		<pubDate>Wed, 18 Jan 2017 17:31:19 +0000</pubDate>
+				<category><![CDATA[Actualités]]></category>
+		<category><![CDATA[Poireau Universe]]></category>
+		<guid isPermaLink="false">/?p=691</guid>
+
+					<description><![CDATA[Philippe, lycéen de seize ans, vient d’emménager à Bartenheim, une petite ville d’Alsace. Alors qu’il entame sa scolarité dans le fameux lycée de la ville, le Lycée des Poireaux, lui qui pensait passer une scolarité douillette se rendra très vite compte que tout ne se passera pas comme prévu… Placé par erreur dans la section Abibac, [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Ode à La Fraude – Adrien Moyaux</title>
+		<link>/ode-fraude/</link>
+		
+		<dc:creator><![CDATA[Adrien Moyaux]]></dc:creator>
+		<pubDate>Mon, 26 Dec 2016 14:25:33 +0000</pubDate>
+				<category><![CDATA[Poésie]]></category>
+		<category><![CDATA[Poireau Universe]]></category>
+		<guid isPermaLink="false">/?p=1</guid>
+
+					<description><![CDATA[Télécharger le poème au format PDF L’important c’est mon argent, Je le répète à tout vent. Y nageant joyeusement, Je redécouvre un diamant. Mes possessions et liqueurs, Contribuent à mon bonheur. Car l’argent n’a pas d’odeur, Mais billets une saveur. Même si j’y ai pensé, Rien ne sert de spéculer. Un vieux fraudeur avisé, M’a [&#8230;]]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>
